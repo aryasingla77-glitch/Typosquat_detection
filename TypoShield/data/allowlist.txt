@@ -1,0 +1,7 @@
+# Known-safe allowlist (one domain or token per line)
+mybank.com
+trusted-site.org
+internal-test.dev
+localhost
+example.com
+example.org
